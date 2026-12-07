@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Kiara</string>
+    <string name="kiara_brand_wordmark">KIARA</string>
+    <string name="kiara_tagline">Your caring bilingual AI companion in English &amp; हिंदी</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_chat">Chat</string>
+    <string name="nav_memory">Memory</string>
+    <string name="nav_settings">Settings</string>
+    <string name="auth_sign_in_cta">Sign in with Google</string>
+    <string name="auth_subtitle">Sync your personal memories and bilingual chats securely across Android and future Windows devices.</string>
+    <string name="mic_tap_to_speak">Tap to speak</string>
+    <string name="mic_listening">Listening…</string>
+    <string name="mic_speaking">Speaking…</string>
+    <string name="mic_thinking">Thinking…</string>
+    <string name="memory_consent_title">Conversation Memory</string>
+    <string name="memory_consent_desc">Allow KIARA to remember your preferences, routines, and goals across conversations.</string>
+    <string name="cd_kiara_avatar">KIARA futuristic anime companion avatar</string>
+    <string name="cd_mic_button">Microphone voice input button</string>
+    <string name="cd_send_button">Send message</string>
+    <string name="cd_stop_speaking">Stop speaking</string>
+    <string name="cd_speak_message">Read message aloud</string>
+</resources>

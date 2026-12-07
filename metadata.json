@@ -1,0 +1,6 @@
+{
+  "name": "Kiara",
+  "description": "Caring, intelligent bilingual AI companion with voice interaction, memory, and device integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

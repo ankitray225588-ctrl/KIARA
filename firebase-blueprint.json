@@ -1,0 +1,134 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "User companion preferences and explicit memory consent state synced across devices.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Authenticated Firebase user UID."
+        },
+        "displayName": {
+          "type": "string",
+          "description": "User display name."
+        },
+        "memoryConsent": {
+          "type": "boolean",
+          "description": "Whether the user has granted explicit consent to save conversation memories."
+        },
+        "preferredLanguage": {
+          "type": "string",
+          "enum": ["AUTO", "ENGLISH", "HINDI", "HINGLISH"],
+          "description": "Preferred conversation language mode."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp (FieldValue.serverTimestamp()) when profile was created."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp (FieldValue.serverTimestamp()) when profile was updated."
+        }
+      },
+      "required": ["userId", "memoryConsent", "preferredLanguage", "createdAt", "updatedAt"]
+    },
+    "MemoryItem": {
+      "title": "MemoryItem",
+      "description": "A user-consented memory fact, preference, routine, or goal remembered by KIARA.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Owner Firebase UID."
+        },
+        "content": {
+          "type": "string",
+          "description": "Human-readable memory note."
+        },
+        "category": {
+          "type": "string",
+          "enum": ["PREFERENCE", "FACT", "ROUTINE", "GOAL"],
+          "description": "Memory category."
+        },
+        "language": {
+          "type": "string",
+          "enum": ["en", "hi", "bilingual"],
+          "description": "Language of the memory entry."
+        },
+        "source": {
+          "type": "string",
+          "enum": ["conversation", "manual"],
+          "description": "How the memory was created."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp (FieldValue.serverTimestamp()) when memory was created."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp (FieldValue.serverTimestamp()) when memory was updated."
+        }
+      },
+      "required": ["userId", "content", "category", "language", "source", "createdAt", "updatedAt"]
+    },
+    "ChatMessage": {
+      "title": "ChatMessage",
+      "description": "A persisted bilingual chat turn between the user and KIARA.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Owner Firebase UID."
+        },
+        "role": {
+          "type": "string",
+          "enum": ["USER", "KIARA"],
+          "description": "Message speaker role."
+        },
+        "text": {
+          "type": "string",
+          "description": "Message body in English, Hindi, or Hinglish."
+        },
+        "languageTag": {
+          "type": "string",
+          "enum": ["en", "hi", "bilingual"],
+          "description": "Detected or preferred language tag."
+        },
+        "engineUsed": {
+          "type": "string",
+          "enum": ["CLOUD_GEMINI", "OFFLINE_LOCAL"],
+          "description": "AI engine that handled this turn."
+        },
+        "commandSummary": {
+          "type": "string",
+          "description": "Optional device command action summary."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp (FieldValue.serverTimestamp()) when message was created."
+        }
+      },
+      "required": ["userId", "role", "text", "languageTag", "engineUsed", "createdAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "User companion profile and memory consent settings."
+    },
+    "/users/{userId}/memories/{memoryId}": {
+      "schema": { "$ref": "#/entities/MemoryItem" },
+      "description": "User-consented conversation memories."
+    },
+    "/users/{userId}/messages/{messageId}": {
+      "schema": { "$ref": "#/entities/ChatMessage" },
+      "description": "Persisted bilingual conversation messages."
+    }
+  }
+}
