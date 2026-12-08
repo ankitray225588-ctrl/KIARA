@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "534307481239",
+    "project_id": "kiara-78a0c",
+    "storage_bucket": "kiara-78a0c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:534307481239:android:b2211dcd03776e76aeebd2",
+        "android_client_info": {
+          "package_name": "com.aistudio.kiara.kxrqzp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBzjjHAMLNH-vW5DIzJ8w1l3F1AHShEqA4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
