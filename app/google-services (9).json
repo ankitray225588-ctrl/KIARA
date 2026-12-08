@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "534307481239",
+    "project_id": "kiara-78a0c",
+    "storage_bucket": "kiara-78a0c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:534307481239:android:b2211dcd03776e76aeebd2",
+        "android_client_info": {
+          "package_name": "com.aistudio.kiara.kxrqzp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "534307481239-2285mtr9m9gdqmk6votnog86vspess40.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.aistudio.kiara.kxrqzp",
+            "certificate_hash": "0110a97d95f883ceddf1ca3efbb4a30cf75ee7c5"
+          }
+        },
+        {
+          "client_id": "534307481239-73648dpvjuuq1emt035on002of0bs9ji.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.aistudio.kiara.kxrqzp",
+            "certificate_hash": "a15d712835e65971407fba332992ca63af283a18"
+          }
+        },
+        {
+          "client_id": "534307481239-gklh84fvt0tvo31mrhq13vjddbm2ci82.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBzjjHAMLNH-vW5DIzJ8w1l3F1AHShEqA4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "534307481239-gklh84fvt0tvo31mrhq13vjddbm2ci82.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
